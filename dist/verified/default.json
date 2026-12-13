@@ -2,55 +2,19 @@
   "spider": "",
   "lives": [
     {
-      "name": "央卫•移动源",
+      "name": "央卫·移动源",
       "type": 0,
       "url": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/list.txt",
       "playerType": 1
     },
     {
-      "name": "央卫•阿里源",
+      "name": "央卫·阿里源",
       "type": 0,
       "url": "https://gcore.jsdelivr.net/gh/dxawi/0@main/tvlive.txt",
       "playerType": 1
     }
   ],
   "sites": [
-    {
-      "key": "08770a213d5c282a0fe20bf7648a9aba",
-      "name": "非凡",
-      "type": 1,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "73b5c89acc8a7c24118857fc514e9218b",
-      "name": "非凡·备",
-      "type": 1,
-      "api": "http://ffzy3.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "fb264ae3b34e829817f35b9b59ea9c36",
-      "name": "量子",
-      "type": 1,
-      "api": "https://lzizy4.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "548c69066731916a1611dacb0e3b452cb",
-      "name": "量子·备",
-      "type": 1,
-      "api": "https://lzizy8.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
     {
       "key": "e750d6da567daae09c179aec32891d63",
       "name": "最大",
@@ -65,24 +29,6 @@
       "name": "最大·备",
       "type": 1,
       "api": "https://zuidazy.co/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "2db4768781aebc9d0dd0de88a838ceb8",
-      "name": "红牛",
-      "type": 1,
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "b76a940e9785b5348840472552e70374b",
-      "name": "红牛·备",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -115,15 +61,6 @@
       "filterable": 0
     },
     {
-      "key": "e743537b66dc4d8932f3a3800fdb7477",
-      "name": "豪华",
-      "type": 1,
-      "api": "https://www.haohuazy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "be2647749acad7d9ad787c87cb03e9d4",
       "name": "牛牛",
       "type": 1,
@@ -142,46 +79,10 @@
       "filterable": 0
     },
     {
-      "key": "3b413ffe4c72f0b8f99ca6a868075d99",
-      "name": "U酷",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "7de11eca32356644ce7da016fa2412e5",
-      "name": "玉兔资源",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "5df752820b133e0e7b9ba6634e3f7dbb",
       "name": "闪电",
       "type": 1,
       "api": "https://sdzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "ef763a837d779012d8451f816f881188",
-      "name": "百度",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "xml_火狐",
-      "name": "火狐接口",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -196,15 +97,6 @@
       "filterable": 0
     },
     {
-      "key": "cc8221d0e6ce9ce89d28e502caeb555d",
-      "name": "天涯",
-      "type": 1,
-      "api": "https://ty.tyyszy5.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "a7309ad5614fb7c13fa6d3e49639f8be",
       "name": "丫丫",
       "type": 1,
@@ -214,7 +106,7 @@
       "filterable": 0
     },
     {
-      "key": "e5df2aa0492ba0d57b047c1cdf009001",
+      "key": "e5df2aa0492ba0d57b047c1cdf009001x",
       "name": "360",
       "type": 1,
       "api": "https://360zy.tv/api.php/provide/vod/",
@@ -223,8 +115,8 @@
       "filterable": 0
     },
     {
-      "key": "360资源",
-      "name": "360资源",
+      "key": "360资源x",
+      "name": "360·备",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
@@ -412,10 +304,7 @@
       ]
     }
   ],
-  "ads": [
-    "static-mozai.4gtv.tv",
-    "s3t3d2y8.afcdn.net"
-  ],
+  "ads": [],
   "parses": [],
-  "home": "非凡"
+  "home": "墨斗"
 }
